@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CIHUY RESTO Online</title>
+    <style>
+        body {
+            background-color: blue;
+            font-family: Arial, sans-serif;
+            color: black;
+        }
+
+        h1 {
+            font-family: "Curlz MT", cursive;
+            font-size: 36px;
+            color: red;
+            text-align: center;
+        }
+
+        .marquee {
+            font-family: "Curlz MT", cursive;
+            font-size: 28px;
+            color: red;
+        }
+
+        .menu {
+            margin-left: 50px;
+            font-size: 18px;
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 14px;
+            margin-top: 50px;
+            font-style: italic;
+        }
+
+        .media {
+            text-align: center;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Judul Berjalan -->
+    <marquee class="marquee">Welcome in CIHUY RESTO Online</marquee>
+
+    <!-- Menu -->
+    <div class="menu">
+        <p><b>Appetizer:</b> Zuppa Soup, Pan cake</p>
+        <p><b>Main Course:</b> Beef steak, Fried chicken</p>
+        <p><b>Dessert:</b> Puding, Chocolate, Strawberry, Vanilla</p>
+    </div>
+
+    <!-- Promo -->
+    <h3 style="text-align:center; color:green;">
+        Gratis choco blast setiap pemesanan > Rp 50.000
+    </h3>
+
+    <!-- Video dan Audio -->
+    <div class="media">
+        <h2 style="color:white;">Video Promosi</h2>
+        <video width="320" height="240" controls>
+            <source src="videopromo.mp4" type="video/mp4">
+            Browser Anda tidak mendukung video.
+        </video>
+
+        <h2 style="color:white;">Musik Resto</h2>
+        <audio autoplay loop controls>
+            <source src="laguresto.mp3" type="audio/mpeg">
+            Browser Anda tidak mendukung audio.
+        </audio>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        Terimakasih atas kunjungan Anda, semoga Anda puas dengan pelayanan kami.
+    </div>
+
+</body>
+</html>
